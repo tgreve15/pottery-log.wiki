@@ -21,3 +21,5 @@ As the web interface is still in beta, there are some components not quite compl
 Unfortunately this previous version didn't support DatePicker which we also use. 
 
 As such, to use the web interface we will either need to do some conditional work arounds to support it, or just wait until react-native-web finishes the support of the web interface.
+
+https://github.com/creativetimofficial/argon-react-native/issues/17
