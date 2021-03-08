@@ -15,6 +15,7 @@ Unfortunately this then complains about
 As the web interface is still in beta, there are some components not quite completed. Apparently this module was most recently in version 0.11.7 of the reactive-native-web, and not in the newer versions.
 
 * npm install "react-native-web@0.11.7"
+
 [https://stackoverflow.com/questions/59565289/asyncstorage-module-not-found-in-expo-build-notifications]
  
 Unfortunately this previous version didn't support DatePicker which we also use. 
